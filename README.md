@@ -26,3 +26,16 @@ A análise busca transformar os feedbacks em informações claras e objetivas, f
 
 - `README.md` — documentação e apresentação do projeto.
 - `prompt-feedback-bancario.md` — prompt desenvolvido para análise de feedbacks de clientes bancários.
+
+
+   ## 🚀 Melhorias futuras
+
+Como evolução deste projeto, pretendo explorar a integração da análise de feedbacks com uma base de dados, permitindo o processamento periódico de novos comentários de clientes.
+
+Entre as possíveis evoluções estão:
+
+- Automatizar a entrada e análise de novos feedbacks;
+- Armazenar e organizar os resultados para acompanhamento histórico;
+- Criar indicadores para acompanhar a evolução do sentimento dos clientes;
+- Desenvolver dashboards para visualização dos principais problemas e oportunidades;
+- Explorar a integração entre IA Generativa e ferramentas de análise de dados.
