@@ -21,5 +21,8 @@ A análise busca transformar os feedbacks em informações claras e objetivas, f
 - **Markdown** — utilizado para estruturar e documentar o projeto.
 - **GitHub** — utilizado para versionamento, documentação e publicação do projeto.
 
-  ## 📂 Estrutura do projeto
   
+  ## 📂 Estrutura do projeto
+
+- `README.md` — documentação e apresentação do projeto.
+- `prompt-feedback-bancario.md` — prompt desenvolvido para análise de feedbacks de clientes bancários.
