@@ -26,7 +26,7 @@ A base poderá conter:
 
 2. Determine o **sentimento** predominante como positivo, neutro ou negativo.
 
-3. Avalie o **nível de urgência** do problema relatado.
+3. Classifique o nível de urgência como Baixa, Média, Alta ou Crítica.
 
 4. Identifique o produto ou serviço relacionado ao feedback.
 
@@ -40,6 +40,8 @@ A base poderá conter:
 
 9. Priorize os problemas considerando sua recorrência, urgência e possível impacto na experiência do cliente.
 
+10. Quando houver feedbacks recorrentes relacionados a desempenho, estabilidade ou usabilidade dos canais digitais, identifique o padrão e sugira ações de investigação ou melhoria, sempre com base nas evidências fornecidas.
+
 ## Formato da resposta
 
 Apresente o resultado em três partes:
@@ -52,8 +54,7 @@ Produza um resumo objetivo, com no máximo **5 linhas**, apresentando os princip
 
 Organize os resultados utilizando as seguintes colunas:
 
-| Tema | Produto/Serviço | Sentimento | Urgência | Evidência | Ação sugerida |
-| ---- | --------------- | ---------- | -------- | --------- | ------------- |
+| ID/Data | |Tema | Produto/Serviço | Sentimento | Urgência | Evidência | Ação sugerida |
 
 ### 3. Prioridades
 
